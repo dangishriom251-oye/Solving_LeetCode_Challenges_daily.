@@ -1,21 +1,16 @@
 class Solution {
 public:
-    vector<int> twoSum(vector<int>& arr, int tar) {
-        unordered_map<int,int> m;
-        vector<int> ans;
-        int n = arr.size();
-
+    vector<int> twoSum(vector<int>& nums, int target) {
+        map<int, int> mpp;
+        int n = nums.size();
         for(int i=0; i<n; i++){
-            int first = arr[i];
-            int sec = tar - first;
-
-            if(m.find(sec) != m.end()){
-                ans.push_back(i);
-                ans.push_back(m[sec]);
-                break;
+            int num = nums[i];
+            int more = target-num;
+            if(mpp.find(more) != mpp.end()){
+                return {mpp[more], i};
             }
-            m[first] = i;
+            mpp[num] = i;
         }
-        return ans;
+        return{-1, -1};
     }
 };
