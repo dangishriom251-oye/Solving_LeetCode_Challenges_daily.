@@ -104,6 +104,7 @@ The LeetCode submissions will be committed to GitHub automatically.
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/dangishriom251-oye/Solving_LeetCode_Challenges_daily./tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0134-gas-station](https://github.com/dangishriom251-oye/Solving_LeetCode_Challenges_daily./tree/master/0134-gas-station) |
 | [0136-single-number](https://github.com/dangishriom251-oye/Solving_LeetCode_Challenges_daily./tree/master/0136-single-number) |
+| [0169-majority-element](https://github.com/dangishriom251-oye/Solving_LeetCode_Challenges_daily./tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/dangishriom251-oye/Solving_LeetCode_Challenges_daily./tree/master/0189-rotate-array) |
 | [0239-sliding-window-maximum](https://github.com/dangishriom251-oye/Solving_LeetCode_Challenges_daily./tree/master/0239-sliding-window-maximum) |
 | [0283-move-zeroes](https://github.com/dangishriom251-oye/Solving_LeetCode_Challenges_daily./tree/master/0283-move-zeroes) |
@@ -143,6 +144,7 @@ The LeetCode submissions will be committed to GitHub automatically.
 | ------- |
 | [0001-two-sum](https://github.com/dangishriom251-oye/Solving_LeetCode_Challenges_daily./tree/master/0001-two-sum) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/dangishriom251-oye/Solving_LeetCode_Challenges_daily./tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
+| [0169-majority-element](https://github.com/dangishriom251-oye/Solving_LeetCode_Challenges_daily./tree/master/0169-majority-element) |
 | [0387-first-unique-character-in-a-string](https://github.com/dangishriom251-oye/Solving_LeetCode_Challenges_daily./tree/master/0387-first-unique-character-in-a-string) |
 | [0496-next-greater-element-i](https://github.com/dangishriom251-oye/Solving_LeetCode_Challenges_daily./tree/master/0496-next-greater-element-i) |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/dangishriom251-oye/Solving_LeetCode_Challenges_daily./tree/master/3568-minimum-moves-to-clean-the-classroom) |
@@ -164,6 +166,7 @@ The LeetCode submissions will be committed to GitHub automatically.
 ## Counting
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/dangishriom251-oye/Solving_LeetCode_Challenges_daily./tree/master/0169-majority-element) |
 | [0387-first-unique-character-in-a-string](https://github.com/dangishriom251-oye/Solving_LeetCode_Challenges_daily./tree/master/0387-first-unique-character-in-a-string) |
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/dangishriom251-oye/Solving_LeetCode_Challenges_daily./tree/master/3720-lexicographically-smallest-permutation-greater-than-target) |
 ## Sliding Window
@@ -239,6 +242,7 @@ The LeetCode submissions will be committed to GitHub automatically.
 | ------- |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/dangishriom251-oye/Solving_LeetCode_Challenges_daily./tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/dangishriom251-oye/Solving_LeetCode_Challenges_daily./tree/master/0108-convert-sorted-array-to-binary-search-tree) |
+| [0169-majority-element](https://github.com/dangishriom251-oye/Solving_LeetCode_Challenges_daily./tree/master/0169-majority-element) |
 ## Backtracking
 |  |
 | ------- |
@@ -265,6 +269,7 @@ The LeetCode submissions will be committed to GitHub automatically.
 | ------- |
 | [0015-3sum](https://github.com/dangishriom251-oye/Solving_LeetCode_Challenges_daily./tree/master/0015-3sum) |
 | [0075-sort-colors](https://github.com/dangishriom251-oye/Solving_LeetCode_Challenges_daily./tree/master/0075-sort-colors) |
+| [0169-majority-element](https://github.com/dangishriom251-oye/Solving_LeetCode_Challenges_daily./tree/master/0169-majority-element) |
 | [2948-make-lexicographically-smallest-array-by-swapping-elements](https://github.com/dangishriom251-oye/Solving_LeetCode_Challenges_daily./tree/master/2948-make-lexicographically-smallest-array-by-swapping-elements) |
 ## Range Minimum/Maximum Query
 |  |
@@ -323,4 +328,8 @@ The LeetCode submissions will be committed to GitHub automatically.
 | ------- |
 | [0136-single-number](https://github.com/dangishriom251-oye/Solving_LeetCode_Challenges_daily./tree/master/0136-single-number) |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/dangishriom251-oye/Solving_LeetCode_Challenges_daily./tree/master/3568-minimum-moves-to-clean-the-classroom) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/dangishriom251-oye/Solving_LeetCode_Challenges_daily./tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
