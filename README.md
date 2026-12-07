@@ -97,6 +97,7 @@ The LeetCode submissions will be committed to GitHub automatically.
 | [0026-remove-duplicates-from-sorted-array](https://github.com/dangishriom251-oye/Solving_LeetCode_Challenges_daily./tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0031-next-permutation](https://github.com/dangishriom251-oye/Solving_LeetCode_Challenges_daily./tree/master/0031-next-permutation) |
 | [0042-trapping-rain-water](https://github.com/dangishriom251-oye/Solving_LeetCode_Challenges_daily./tree/master/0042-trapping-rain-water) |
+| [0053-maximum-subarray](https://github.com/dangishriom251-oye/Solving_LeetCode_Challenges_daily./tree/master/0053-maximum-subarray) |
 | [0074-search-a-2d-matrix](https://github.com/dangishriom251-oye/Solving_LeetCode_Challenges_daily./tree/master/0074-search-a-2d-matrix) |
 | [0075-sort-colors](https://github.com/dangishriom251-oye/Solving_LeetCode_Challenges_daily./tree/master/0075-sort-colors) |
 | [0084-largest-rectangle-in-histogram](https://github.com/dangishriom251-oye/Solving_LeetCode_Challenges_daily./tree/master/0084-largest-rectangle-in-histogram) |
@@ -154,6 +155,7 @@ The LeetCode submissions will be committed to GitHub automatically.
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/dangishriom251-oye/Solving_LeetCode_Challenges_daily./tree/master/0042-trapping-rain-water) |
+| [0053-maximum-subarray](https://github.com/dangishriom251-oye/Solving_LeetCode_Challenges_daily./tree/master/0053-maximum-subarray) |
 | [0131-palindrome-partitioning](https://github.com/dangishriom251-oye/Solving_LeetCode_Challenges_daily./tree/master/0131-palindrome-partitioning) |
 | [1872-stone-game-viii](https://github.com/dangishriom251-oye/Solving_LeetCode_Challenges_daily./tree/master/1872-stone-game-viii) |
 ## Queue
@@ -240,6 +242,7 @@ The LeetCode submissions will be committed to GitHub automatically.
 ## Divide and Conquer
 |  |
 | ------- |
+| [0053-maximum-subarray](https://github.com/dangishriom251-oye/Solving_LeetCode_Challenges_daily./tree/master/0053-maximum-subarray) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/dangishriom251-oye/Solving_LeetCode_Challenges_daily./tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/dangishriom251-oye/Solving_LeetCode_Challenges_daily./tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0169-majority-element](https://github.com/dangishriom251-oye/Solving_LeetCode_Challenges_daily./tree/master/0169-majority-element) |
