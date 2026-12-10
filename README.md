@@ -98,6 +98,7 @@ The LeetCode submissions will be committed to GitHub automatically.
 | [0031-next-permutation](https://github.com/dangishriom251-oye/Solving_LeetCode_Challenges_daily./tree/master/0031-next-permutation) |
 | [0042-trapping-rain-water](https://github.com/dangishriom251-oye/Solving_LeetCode_Challenges_daily./tree/master/0042-trapping-rain-water) |
 | [0053-maximum-subarray](https://github.com/dangishriom251-oye/Solving_LeetCode_Challenges_daily./tree/master/0053-maximum-subarray) |
+| [0073-set-matrix-zeroes](https://github.com/dangishriom251-oye/Solving_LeetCode_Challenges_daily./tree/master/0073-set-matrix-zeroes) |
 | [0074-search-a-2d-matrix](https://github.com/dangishriom251-oye/Solving_LeetCode_Challenges_daily./tree/master/0074-search-a-2d-matrix) |
 | [0075-sort-colors](https://github.com/dangishriom251-oye/Solving_LeetCode_Challenges_daily./tree/master/0075-sort-colors) |
 | [0084-largest-rectangle-in-histogram](https://github.com/dangishriom251-oye/Solving_LeetCode_Challenges_daily./tree/master/0084-largest-rectangle-in-histogram) |
@@ -147,6 +148,7 @@ The LeetCode submissions will be committed to GitHub automatically.
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/dangishriom251-oye/Solving_LeetCode_Challenges_daily./tree/master/0001-two-sum) |
+| [0073-set-matrix-zeroes](https://github.com/dangishriom251-oye/Solving_LeetCode_Challenges_daily./tree/master/0073-set-matrix-zeroes) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/dangishriom251-oye/Solving_LeetCode_Challenges_daily./tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0169-majority-element](https://github.com/dangishriom251-oye/Solving_LeetCode_Challenges_daily./tree/master/0169-majority-element) |
 | [0387-first-unique-character-in-a-string](https://github.com/dangishriom251-oye/Solving_LeetCode_Challenges_daily./tree/master/0387-first-unique-character-in-a-string) |
@@ -292,6 +294,7 @@ The LeetCode submissions will be committed to GitHub automatically.
 ## Matrix
 |  |
 | ------- |
+| [0073-set-matrix-zeroes](https://github.com/dangishriom251-oye/Solving_LeetCode_Challenges_daily./tree/master/0073-set-matrix-zeroes) |
 | [0074-search-a-2d-matrix](https://github.com/dangishriom251-oye/Solving_LeetCode_Challenges_daily./tree/master/0074-search-a-2d-matrix) |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/dangishriom251-oye/Solving_LeetCode_Challenges_daily./tree/master/3568-minimum-moves-to-clean-the-classroom) |
 ## Math
