@@ -97,6 +97,7 @@ The LeetCode submissions will be committed to GitHub automatically.
 | [0026-remove-duplicates-from-sorted-array](https://github.com/dangishriom251-oye/Solving_LeetCode_Challenges_daily./tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0031-next-permutation](https://github.com/dangishriom251-oye/Solving_LeetCode_Challenges_daily./tree/master/0031-next-permutation) |
 | [0042-trapping-rain-water](https://github.com/dangishriom251-oye/Solving_LeetCode_Challenges_daily./tree/master/0042-trapping-rain-water) |
+| [0048-rotate-image](https://github.com/dangishriom251-oye/Solving_LeetCode_Challenges_daily./tree/master/0048-rotate-image) |
 | [0053-maximum-subarray](https://github.com/dangishriom251-oye/Solving_LeetCode_Challenges_daily./tree/master/0053-maximum-subarray) |
 | [0073-set-matrix-zeroes](https://github.com/dangishriom251-oye/Solving_LeetCode_Challenges_daily./tree/master/0073-set-matrix-zeroes) |
 | [0074-search-a-2d-matrix](https://github.com/dangishriom251-oye/Solving_LeetCode_Challenges_daily./tree/master/0074-search-a-2d-matrix) |
@@ -294,12 +295,14 @@ The LeetCode submissions will be committed to GitHub automatically.
 ## Matrix
 |  |
 | ------- |
+| [0048-rotate-image](https://github.com/dangishriom251-oye/Solving_LeetCode_Challenges_daily./tree/master/0048-rotate-image) |
 | [0073-set-matrix-zeroes](https://github.com/dangishriom251-oye/Solving_LeetCode_Challenges_daily./tree/master/0073-set-matrix-zeroes) |
 | [0074-search-a-2d-matrix](https://github.com/dangishriom251-oye/Solving_LeetCode_Challenges_daily./tree/master/0074-search-a-2d-matrix) |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/dangishriom251-oye/Solving_LeetCode_Challenges_daily./tree/master/3568-minimum-moves-to-clean-the-classroom) |
 ## Math
 |  |
 | ------- |
+| [0048-rotate-image](https://github.com/dangishriom251-oye/Solving_LeetCode_Challenges_daily./tree/master/0048-rotate-image) |
 | [0189-rotate-array](https://github.com/dangishriom251-oye/Solving_LeetCode_Challenges_daily./tree/master/0189-rotate-array) |
 | [1872-stone-game-viii](https://github.com/dangishriom251-oye/Solving_LeetCode_Challenges_daily./tree/master/1872-stone-game-viii) |
 | [1927-sum-game](https://github.com/dangishriom251-oye/Solving_LeetCode_Challenges_daily./tree/master/1927-sum-game) |
