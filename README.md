@@ -115,6 +115,7 @@ The LeetCode submissions will be committed to GitHub automatically.
 | [0485-max-consecutive-ones](https://github.com/dangishriom251-oye/Solving_LeetCode_Challenges_daily./tree/master/0485-max-consecutive-ones) |
 | [0496-next-greater-element-i](https://github.com/dangishriom251-oye/Solving_LeetCode_Challenges_daily./tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/dangishriom251-oye/Solving_LeetCode_Challenges_daily./tree/master/0503-next-greater-element-ii) |
+| [0560-subarray-sum-equals-k](https://github.com/dangishriom251-oye/Solving_LeetCode_Challenges_daily./tree/master/0560-subarray-sum-equals-k) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/dangishriom251-oye/Solving_LeetCode_Challenges_daily./tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 | [1299-replace-elements-with-greatest-element-on-right-side](https://github.com/dangishriom251-oye/Solving_LeetCode_Challenges_daily./tree/master/1299-replace-elements-with-greatest-element-on-right-side) |
 | [1872-stone-game-viii](https://github.com/dangishriom251-oye/Solving_LeetCode_Challenges_daily./tree/master/1872-stone-game-viii) |
@@ -155,6 +156,7 @@ The LeetCode submissions will be committed to GitHub automatically.
 | [0169-majority-element](https://github.com/dangishriom251-oye/Solving_LeetCode_Challenges_daily./tree/master/0169-majority-element) |
 | [0387-first-unique-character-in-a-string](https://github.com/dangishriom251-oye/Solving_LeetCode_Challenges_daily./tree/master/0387-first-unique-character-in-a-string) |
 | [0496-next-greater-element-i](https://github.com/dangishriom251-oye/Solving_LeetCode_Challenges_daily./tree/master/0496-next-greater-element-i) |
+| [0560-subarray-sum-equals-k](https://github.com/dangishriom251-oye/Solving_LeetCode_Challenges_daily./tree/master/0560-subarray-sum-equals-k) |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/dangishriom251-oye/Solving_LeetCode_Challenges_daily./tree/master/3568-minimum-moves-to-clean-the-classroom) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/dangishriom251-oye/Solving_LeetCode_Challenges_daily./tree/master/3718-smallest-missing-multiple-of-k) |
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/dangishriom251-oye/Solving_LeetCode_Challenges_daily./tree/master/3720-lexicographically-smallest-permutation-greater-than-target) |
@@ -322,6 +324,7 @@ The LeetCode submissions will be committed to GitHub automatically.
 ## Prefix Sum
 |  |
 | ------- |
+| [0560-subarray-sum-equals-k](https://github.com/dangishriom251-oye/Solving_LeetCode_Challenges_daily./tree/master/0560-subarray-sum-equals-k) |
 | [1872-stone-game-viii](https://github.com/dangishriom251-oye/Solving_LeetCode_Challenges_daily./tree/master/1872-stone-game-viii) |
 | [3903-smallest-stable-index-i](https://github.com/dangishriom251-oye/Solving_LeetCode_Challenges_daily./tree/master/3903-smallest-stable-index-i) |
 ## Zero-Sum Game
