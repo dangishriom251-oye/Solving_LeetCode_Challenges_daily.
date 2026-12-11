@@ -106,6 +106,7 @@ The LeetCode submissions will be committed to GitHub automatically.
 | [0084-largest-rectangle-in-histogram](https://github.com/dangishriom251-oye/Solving_LeetCode_Challenges_daily./tree/master/0084-largest-rectangle-in-histogram) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/dangishriom251-oye/Solving_LeetCode_Challenges_daily./tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/dangishriom251-oye/Solving_LeetCode_Challenges_daily./tree/master/0108-convert-sorted-array-to-binary-search-tree) |
+| [0119-pascals-triangle-ii](https://github.com/dangishriom251-oye/Solving_LeetCode_Challenges_daily./tree/master/0119-pascals-triangle-ii) |
 | [0134-gas-station](https://github.com/dangishriom251-oye/Solving_LeetCode_Challenges_daily./tree/master/0134-gas-station) |
 | [0136-single-number](https://github.com/dangishriom251-oye/Solving_LeetCode_Challenges_daily./tree/master/0136-single-number) |
 | [0169-majority-element](https://github.com/dangishriom251-oye/Solving_LeetCode_Challenges_daily./tree/master/0169-majority-element) |
@@ -165,6 +166,7 @@ The LeetCode submissions will be committed to GitHub automatically.
 | ------- |
 | [0042-trapping-rain-water](https://github.com/dangishriom251-oye/Solving_LeetCode_Challenges_daily./tree/master/0042-trapping-rain-water) |
 | [0053-maximum-subarray](https://github.com/dangishriom251-oye/Solving_LeetCode_Challenges_daily./tree/master/0053-maximum-subarray) |
+| [0119-pascals-triangle-ii](https://github.com/dangishriom251-oye/Solving_LeetCode_Challenges_daily./tree/master/0119-pascals-triangle-ii) |
 | [0131-palindrome-partitioning](https://github.com/dangishriom251-oye/Solving_LeetCode_Challenges_daily./tree/master/0131-palindrome-partitioning) |
 | [1872-stone-game-viii](https://github.com/dangishriom251-oye/Solving_LeetCode_Challenges_daily./tree/master/1872-stone-game-viii) |
 ## Queue
