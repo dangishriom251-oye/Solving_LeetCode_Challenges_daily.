@@ -111,6 +111,7 @@ The LeetCode submissions will be committed to GitHub automatically.
 | [0136-single-number](https://github.com/dangishriom251-oye/Solving_LeetCode_Challenges_daily./tree/master/0136-single-number) |
 | [0169-majority-element](https://github.com/dangishriom251-oye/Solving_LeetCode_Challenges_daily./tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/dangishriom251-oye/Solving_LeetCode_Challenges_daily./tree/master/0189-rotate-array) |
+| [0229-majority-element-ii](https://github.com/dangishriom251-oye/Solving_LeetCode_Challenges_daily./tree/master/0229-majority-element-ii) |
 | [0239-sliding-window-maximum](https://github.com/dangishriom251-oye/Solving_LeetCode_Challenges_daily./tree/master/0239-sliding-window-maximum) |
 | [0283-move-zeroes](https://github.com/dangishriom251-oye/Solving_LeetCode_Challenges_daily./tree/master/0283-move-zeroes) |
 | [0485-max-consecutive-ones](https://github.com/dangishriom251-oye/Solving_LeetCode_Challenges_daily./tree/master/0485-max-consecutive-ones) |
@@ -155,6 +156,7 @@ The LeetCode submissions will be committed to GitHub automatically.
 | [0073-set-matrix-zeroes](https://github.com/dangishriom251-oye/Solving_LeetCode_Challenges_daily./tree/master/0073-set-matrix-zeroes) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/dangishriom251-oye/Solving_LeetCode_Challenges_daily./tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0169-majority-element](https://github.com/dangishriom251-oye/Solving_LeetCode_Challenges_daily./tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/dangishriom251-oye/Solving_LeetCode_Challenges_daily./tree/master/0229-majority-element-ii) |
 | [0387-first-unique-character-in-a-string](https://github.com/dangishriom251-oye/Solving_LeetCode_Challenges_daily./tree/master/0387-first-unique-character-in-a-string) |
 | [0496-next-greater-element-i](https://github.com/dangishriom251-oye/Solving_LeetCode_Challenges_daily./tree/master/0496-next-greater-element-i) |
 | [0560-subarray-sum-equals-k](https://github.com/dangishriom251-oye/Solving_LeetCode_Challenges_daily./tree/master/0560-subarray-sum-equals-k) |
@@ -180,6 +182,7 @@ The LeetCode submissions will be committed to GitHub automatically.
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/dangishriom251-oye/Solving_LeetCode_Challenges_daily./tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/dangishriom251-oye/Solving_LeetCode_Challenges_daily./tree/master/0229-majority-element-ii) |
 | [0387-first-unique-character-in-a-string](https://github.com/dangishriom251-oye/Solving_LeetCode_Challenges_daily./tree/master/0387-first-unique-character-in-a-string) |
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/dangishriom251-oye/Solving_LeetCode_Challenges_daily./tree/master/3720-lexicographically-smallest-permutation-greater-than-target) |
 ## Sliding Window
@@ -284,6 +287,7 @@ The LeetCode submissions will be committed to GitHub automatically.
 | [0015-3sum](https://github.com/dangishriom251-oye/Solving_LeetCode_Challenges_daily./tree/master/0015-3sum) |
 | [0075-sort-colors](https://github.com/dangishriom251-oye/Solving_LeetCode_Challenges_daily./tree/master/0075-sort-colors) |
 | [0169-majority-element](https://github.com/dangishriom251-oye/Solving_LeetCode_Challenges_daily./tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/dangishriom251-oye/Solving_LeetCode_Challenges_daily./tree/master/0229-majority-element-ii) |
 | [2948-make-lexicographically-smallest-array-by-swapping-elements](https://github.com/dangishriom251-oye/Solving_LeetCode_Challenges_daily./tree/master/2948-make-lexicographically-smallest-array-by-swapping-elements) |
 ## Range Minimum/Maximum Query
 |  |
@@ -351,6 +355,7 @@ The LeetCode submissions will be committed to GitHub automatically.
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/dangishriom251-oye/Solving_LeetCode_Challenges_daily./tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/dangishriom251-oye/Solving_LeetCode_Challenges_daily./tree/master/0229-majority-element-ii) |
 ## Simulation
 |  |
 | ------- |
